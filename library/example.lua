@@ -1,4 +1,4 @@
-local Library, UILibNotifications, UILibThemes = loadstring(game:HttpGet("link"))() -- library link
+local Library, UILibNotifications, UILibThemes = loadstring(game:HttpGet("https://raw.githubusercontent.com/veracrypter/shariktool/refs/heads/main/library/source.lua"))() -- library link
 
 local Settings = {
     -- main window name
